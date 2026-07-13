@@ -12,7 +12,7 @@ namespace AmarionCodex
     {
         public const string PluginGuid = "com.amarion.codex";
         public const string PluginName = "Amarion Codex";
-        public const string PluginVersion = "0.3.3";
+        public const string PluginVersion = "0.3.4";
 
         internal static PluginCore Instance;
 

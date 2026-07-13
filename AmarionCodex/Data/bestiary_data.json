@@ -249,6 +249,7 @@
           "maxLevel": 32,
           "isBoss": true,
           "loot": [
+            "Diamond",
             "Ealdred's Journal",
             "Famish",
             "Pg. 7: Faded Entry",
@@ -3766,8 +3767,8 @@
         {
           "name": "Thomson Rhett",
           "normalizedName": "thomson rhett",
-          "minLevel": 25,
-          "maxLevel": 25,
+          "minLevel": 15,
+          "maxLevel": 15,
           "isBoss": false,
           "loot": [],
           "questsGiven": [],
@@ -4259,8 +4260,8 @@
         {
           "name": "Ghost of Wyland Sercher",
           "normalizedName": "ghost of wyland sercher",
-          "minLevel": 4,
-          "maxLevel": 4,
+          "minLevel": 7,
+          "maxLevel": 7,
           "isBoss": false,
           "loot": [
             "Bread",
@@ -5247,7 +5248,8 @@
           ],
           "questsGiven": [],
           "questsTurnIn": [
-            "The Lost Soul"
+            "The Lost Soul",
+            "The Lost Soul Pt. 3"
           ],
           "questItems": []
         },
@@ -5856,6 +5858,25 @@
           "questItems": []
         },
         {
+          "name": "Molorai Archivist",
+          "normalizedName": "molorai archivist",
+          "minLevel": 11,
+          "maxLevel": 11,
+          "isBoss": false,
+          "loot": [
+            "Hardened Sceptre",
+            "Luminstone",
+            "Ring of Clarity",
+            "Runed Molorai Axe",
+            "Spell Scroll: Intrusive Ideas",
+            "Star Stone",
+            "Swirlstone Ring"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
           "name": "Molorai Militia Arcanist",
           "normalizedName": "molorai militia arcanist",
           "minLevel": 9,
@@ -5903,6 +5924,7 @@
             "Citrine Stone",
             "Cold Steel Greaves",
             "Cold Steel Helm",
+            "Linked Chain Shirt",
             "Luminstone",
             "Molorai Axe",
             "Molorai Bow",
@@ -6148,6 +6170,23 @@
           "questItems": []
         },
         {
+          "name": "Chunk of Amarion",
+          "normalizedName": "chunk of amarion",
+          "minLevel": 42,
+          "maxLevel": 42,
+          "isBoss": true,
+          "loot": [
+            "Amarionite Garb",
+            "Colorless Trousers",
+            "King's Gambit",
+            "Planar Stone",
+            "Planar Stone Shards"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
           "name": "Braxon Ice Crystal",
           "normalizedName": "braxon ice crystal",
           "minLevel": 42,
@@ -6217,6 +6256,7 @@
           "loot": [
             "Planar Stone",
             "Planar Stone Shards",
+            "Sivakrux",
             "Skill Book: Multifocus",
             "Spell Scroll: Brax's Wrath",
             "Thaumic Boots",
@@ -6259,8 +6299,11 @@
           "maxLevel": 42,
           "isBoss": false,
           "loot": [
+            "Flaming Staff",
             "Planar Stone",
             "Planar Stone Shards",
+            "Skill Book: Multifocus",
+            "Spell Scroll: Brax's Wrath",
             "Thaumic Boots",
             "Thaumic Handwraps",
             "Thaumic Hood",
@@ -6280,8 +6323,11 @@
           "maxLevel": 42,
           "isBoss": false,
           "loot": [
+            "Cloak of Frost",
             "Planar Stone",
             "Planar Stone Shards",
+            "Skill Book: Multifocus",
+            "Spell Scroll: Ice Meteor",
             "Thaumic Boots",
             "Thaumic Handwraps",
             "Thaumic Hood",
@@ -6300,7 +6346,11 @@
           "minLevel": 42,
           "maxLevel": 42,
           "isBoss": false,
-          "loot": [],
+          "loot": [
+            "Planar Stone",
+            "Planar Stone Shards",
+            "Sivakrux"
+          ],
           "questsGiven": [],
           "questsTurnIn": [],
           "questItems": []
@@ -6450,6 +6500,54 @@
           "questItems": []
         },
         {
+          "name": "Large Fire Elemental",
+          "normalizedName": "large fire elemental",
+          "minLevel": 42,
+          "maxLevel": 42,
+          "isBoss": false,
+          "loot": [
+            "Flaming Staff",
+            "Planar Stone",
+            "Planar Stone Shards",
+            "Skill Book: Multifocus",
+            "Spell Scroll: Brax's Wrath",
+            "Thaumic Boots",
+            "Thaumic Handwraps",
+            "Thaumic Hood",
+            "Thaumic Sleeves",
+            "Thaumic Trousers",
+            "Thaumic Vestiment",
+            "Thaumic Wraps"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Large Ice Elemental",
+          "normalizedName": "large ice elemental",
+          "minLevel": 42,
+          "maxLevel": 42,
+          "isBoss": false,
+          "loot": [
+            "Cloak of Frost",
+            "Planar Stone",
+            "Planar Stone Shards",
+            "Skill Book: Multifocus",
+            "Spell Scroll: Ice Meteor",
+            "Thaumic Boots",
+            "Thaumic Handwraps",
+            "Thaumic Hood",
+            "Thaumic Sleeves",
+            "Thaumic Trousers",
+            "Thaumic Vestiment",
+            "Thaumic Wraps"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
           "name": "Brax God of Elements",
           "normalizedName": "brax god of elements",
           "minLevel": 43,
@@ -6465,6 +6563,7 @@
             "Mana Strand Bracer",
             "Mana Strand Tunic",
             "Planar Stone",
+            "Platinum Statue: Brax",
             "Shard of Infinity",
             "Sivakrux",
             "Tenet of Braxonia",
@@ -6484,8 +6583,8 @@
         {
           "name": "Cluster of Eggs",
           "normalizedName": "cluster of eggs",
-          "minLevel": 1,
-          "maxLevel": 1,
+          "minLevel": 35,
+          "maxLevel": 35,
           "isBoss": false,
           "loot": [],
           "questsGiven": [],
@@ -6529,7 +6628,8 @@
             "Chthonic Tunic",
             "Chthonic Wristlet",
             "Planar Stone",
-            "Planar Stone Shards"
+            "Planar Stone Shards",
+            "Spilling Blade"
           ],
           "questsGiven": [],
           "questsTurnIn": [],
@@ -6552,6 +6652,7 @@
             "Chthonic Wristlet",
             "Planar Stone",
             "Planar Stone Shards",
+            "Spell Scroll: Planar Healing",
             "Thornwood Bracer",
             "Willowcutter"
           ],
@@ -6698,20 +6799,7 @@
           "minLevel": 42,
           "maxLevel": 42,
           "isBoss": false,
-          "loot": [
-            "Chthonic Armwraps",
-            "Chthonic Handwraps",
-            "Chthonic Hood",
-            "Chthonic Pants",
-            "Chthonic Sandals",
-            "Chthonic Tunic",
-            "Chthonic Wristlet",
-            "Planar Stone",
-            "Planar Stone Shards",
-            "Spell Scroll: Group Regrowth",
-            "Spell Scroll: Necrotizing Bloom",
-            "Spell Scroll: Vibrant Regrowth"
-          ],
+          "loot": [],
           "questsGiven": [],
           "questsTurnIn": [],
           "questItems": []
@@ -6800,7 +6888,8 @@
             "Planar Stone Shards",
             "Spell Scroll: Group Regrowth",
             "Spell Scroll: Necrotizing Bloom",
-            "Spell Scroll: Vibrant Regrowth"
+            "Spell Scroll: Vibrant Regrowth",
+            "Twinkling Boots"
           ],
           "questsGiven": [],
           "questsTurnIn": [],
@@ -6858,6 +6947,7 @@
             "Chthonic Sandals",
             "Chthonic Tunic",
             "Chthonic Wristlet",
+            "Minotaur Wristguard",
             "Planar Stone",
             "Planar Stone Shards",
             "Spell Scroll: Group Regrowth",
@@ -6916,22 +7006,56 @@
           "questItems": []
         },
         {
+          "name": "Faerie Trickster",
+          "normalizedName": "faerie trickster",
+          "minLevel": 42,
+          "maxLevel": 42,
+          "isBoss": false,
+          "loot": [
+            "Chthonic Armwraps",
+            "Chthonic Handwraps",
+            "Chthonic Hood",
+            "Chthonic Pants",
+            "Chthonic Sandals",
+            "Chthonic Tunic",
+            "Chthonic Wristlet",
+            "Planar Stone",
+            "Planar Stone Shards",
+            "Spell Scroll: Group Regrowth",
+            "Spell Scroll: Necrotizing Bloom",
+            "Spell Scroll: Vibrant Regrowth",
+            "Twinkling Boots"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
           "name": "Fernalla Goddess of Nature",
           "normalizedName": "fernalla goddess of nature",
           "minLevel": 40,
           "maxLevel": 40,
           "isBoss": true,
           "loot": [
+            "Abominable Ribcage",
+            "Arachnid Carapace",
             "Bear Bone Club",
             "Bracer of Seeds",
             "Cycle's Edge",
+            "Fernalla's Paintbrush",
+            "Gem Encrusted Sash",
             "Insistence",
             "Letters and Words",
+            "Platinum Statue: Fernalla",
             "Priel Standard",
             "Rebirth",
+            "Repellant Ring",
             "Sea Glass",
             "Shroud of Nature",
-            "Star Stone"
+            "Skittering Boots",
+            "Star Stone",
+            "Thornwood Bracer",
+            "Trickster's Tunic"
           ],
           "questsGiven": [
             "A Dying Wish, Part 4"
@@ -7137,6 +7261,7 @@
             "Eventide Greaves",
             "Eventide Helm",
             "Eventide Vambraces",
+            "Moonmaker",
             "Planar Stone",
             "Planar Stone Shards",
             "Radiant Boots",
@@ -7176,6 +7301,7 @@
             "Radiant Greaves",
             "Radiant Helm",
             "Radiant Vambraces",
+            "Ring of Allegiance",
             "Skill Book: Celestial Smite III",
             "Spell Scroll: Solar Winds"
           ],
@@ -7222,11 +7348,21 @@
           "maxLevel": 43,
           "isBoss": true,
           "loot": [
+            "Advisor's Sword",
             "Aevum",
             "Astral March",
+            "Blade of Grace",
+            "Cosmic Barrier",
+            "Ellipse Cord",
+            "Halo of Twin Skies",
             "Imperium",
+            "Interstellar Charm",
+            "Meteor Metal Boots",
             "Moonlit Mask",
             "Nova",
+            "Orbital Loop",
+            "Planar Stone",
+            "Platinum Statue: Soluna",
             "Shifted Fate"
           ],
           "questsGiven": [],
@@ -7798,6 +7934,7 @@
             "Crafting: Azynthian Dining Room",
             "Crafting: Azynthian Living Room",
             "Crafting: Azynthian Resting Place",
+            "Crafting: Enchanted Smithy",
             "Crafting: Expert Training Room",
             "Crafting: Game Room",
             "Crafting: Loomingwood Market",
@@ -9018,7 +9155,7 @@
           "maxLevel": 19,
           "isBoss": false,
           "loot": [
-            "Blueprint: Smithy",
+            "Blueprint: Enchanted Smithy",
             "Blueprint: Stone Auction",
             "Blueprint: Stone Bank",
             "Blueprint: Stone Dining",
@@ -9164,7 +9301,7 @@
           "maxLevel": 24,
           "isBoss": false,
           "loot": [
-            "Blueprint: Smithy",
+            "Blueprint: Enchanted Smithy",
             "Blueprint: Stone Auction",
             "Blueprint: Stone Bank",
             "Blueprint: Stone Dining",
@@ -9219,7 +9356,7 @@
           "maxLevel": 25,
           "isBoss": false,
           "loot": [
-            "Blueprint: Smithy",
+            "Blueprint: Enchanted Smithy",
             "Blueprint: Stone Auction",
             "Blueprint: Stone Bank",
             "Blueprint: Stone Dining",
@@ -13618,9 +13755,25 @@
           "maxLevel": 42,
           "isBoss": true,
           "loot": [
+            "Cyclone Steel Boots",
+            "Cyclone Steel Bracer",
+            "Cyclone Steel Gloves",
+            "Cyclone Steel Greaves",
+            "Cyclone Steel Helm",
+            "Cyclone Steel Plate",
+            "Cyclone Steel Sleeves",
             "Honsus' Bow",
             "Oceanic Charm",
-            "Sibling's Locket"
+            "Planar Stone",
+            "Planar Stone Shards",
+            "Sibling's Locket",
+            "Skyseared Boots",
+            "Skyseared Brace",
+            "Skyseared Gloves",
+            "Skyseared Hood",
+            "Skyseared Leggings",
+            "Skyseared Sleeves",
+            "Skyseared Tunic"
           ],
           "questsGiven": [],
           "questsTurnIn": [],
@@ -13662,8 +13815,24 @@
           "isBoss": true,
           "loot": [
             "Blueprint: Expert Training Room",
+            "Cyclone Steel Boots",
+            "Cyclone Steel Bracer",
+            "Cyclone Steel Gloves",
+            "Cyclone Steel Greaves",
+            "Cyclone Steel Helm",
+            "Cyclone Steel Plate",
+            "Cyclone Steel Sleeves",
             "Gladiator's Axe",
             "Gladiator's Coil",
+            "Planar Stone",
+            "Planar Stone Shards",
+            "Skyseared Boots",
+            "Skyseared Brace",
+            "Skyseared Gloves",
+            "Skyseared Hood",
+            "Skyseared Leggings",
+            "Skyseared Sleeves",
+            "Skyseared Tunic",
             "Spell Scroll: Vitheo's Sight IV"
           ],
           "questsGiven": [],
@@ -13695,6 +13864,17 @@
         {
           "name": "Vithean Executioner",
           "normalizedName": "vithean executioner",
+          "minLevel": 42,
+          "maxLevel": 42,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Vithean Immortal",
+          "normalizedName": "vithean immortal",
           "minLevel": 42,
           "maxLevel": 42,
           "isBoss": false,
@@ -13755,6 +13935,7 @@
             "Cyclone Steel Sleeves",
             "Planar Stone",
             "Planar Stone Shards",
+            "Sivakrux",
             "Skill Book: Tactical Opportunist",
             "Skyseared Boots",
             "Skyseared Brace",
@@ -15040,7 +15221,7 @@
           "maxLevel": 19,
           "isBoss": false,
           "loot": [
-            "Blueprint: Smithy",
+            "Blueprint: Enchanted Smithy",
             "Blueprint: Stone Auction",
             "Blueprint: Stone Bank",
             "Blueprint: Stone Dining",
@@ -15412,6 +15593,26 @@
     {
       "key": "Windwashed",
       "value": "Windwashed Pass"
+    },
+    {
+      "key": "PlaneOfBrax",
+      "value": "Brax's Plane of Elements"
+    },
+    {
+      "key": "PlaneOfFernalla",
+      "value": "Plane of the Willow"
+    },
+    {
+      "key": "PlaneOfSoluna",
+      "value": "Soluna's Celestial Plane"
+    },
+    {
+      "key": "PlaneOfVitheo",
+      "value": "Vitheo's Plane of Valor"
+    },
+    {
+      "key": "Shivering",
+      "value": "Shivering Step"
     },
     {
       "key": "None",
