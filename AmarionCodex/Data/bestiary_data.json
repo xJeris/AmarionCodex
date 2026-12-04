@@ -2879,6 +2879,164 @@
       ]
     },
     {
+      "name": "Glowmere Grotto",
+      "levelRange": "22-30",
+      "isDungeon": true,
+      "npcs": [
+        {
+          "name": "Skeletal Cutthroat",
+          "normalizedName": "skeletal cutthroat",
+          "minLevel": 25,
+          "maxLevel": 25,
+          "isBoss": false,
+          "loot": [
+            "Ancient Bone",
+            "Sea Glass",
+            "Sivakrux",
+            "Treasure Map"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Skeletal Pirate",
+          "normalizedName": "skeletal pirate",
+          "minLevel": 23,
+          "maxLevel": 23,
+          "isBoss": false,
+          "loot": [
+            "Ancient Bone",
+            "Sea Glass",
+            "Sivakrux",
+            "Treasure Map"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Skeletal Buccaneer",
+          "normalizedName": "skeletal buccaneer",
+          "minLevel": 24,
+          "maxLevel": 24,
+          "isBoss": false,
+          "loot": [
+            "Ancient Bone",
+            "Sea Glass",
+            "Sivakrux",
+            "Treasure Map"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Ghostly Cannoneer",
+          "normalizedName": "ghostly cannoneer",
+          "minLevel": 26,
+          "maxLevel": 26,
+          "isBoss": false,
+          "loot": [
+            "Ancient Bone",
+            "Sea Glass",
+            "Sivakrux",
+            "Treasure Map"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Ghostly Buccaneer",
+          "normalizedName": "ghostly buccaneer",
+          "minLevel": 25,
+          "maxLevel": 25,
+          "isBoss": false,
+          "loot": [
+            "Ancient Bone",
+            "Sea Glass",
+            "Sivakrux",
+            "Treasure Map"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Ghostly Oracle",
+          "normalizedName": "ghostly oracle",
+          "minLevel": 28,
+          "maxLevel": 28,
+          "isBoss": true,
+          "loot": [
+            "Ancient Bone",
+            "Sea Glass",
+            "Oracle Wand",
+            "Patinated Bangle",
+            "Sivakrux"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Ghostly Captain",
+          "normalizedName": "ghostly captain",
+          "minLevel": 29,
+          "maxLevel": 29,
+          "isBoss": true,
+          "loot": [
+            "Ancient Bone",
+            "Sea Glass",
+            "Skallywag's Hanger",
+            "Captain's Dinner Jacket",
+            "Bearskin Cape",
+            "Pg. 7: Faded Entry",
+            "Pirate Musings",
+            "Sivakrux"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Bilgerat's Remains",
+          "normalizedName": "bilgerats remains",
+          "minLevel": 27,
+          "maxLevel": 27,
+          "isBoss": true,
+          "loot": [
+            "Ancient Bone",
+            "Sea Glass",
+            "Bilgerat's Stranglers",
+            "Swordstruck Ring",
+            "Sivakrux"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Martin the Shipwright",
+          "normalizedName": "martin the shipwright",
+          "minLevel": 28,
+          "maxLevel": 28,
+          "isBoss": true,
+          "loot": [
+            "Ancient Bone",
+            "Sea Glass",
+            "Deckworn Shoes",
+            "Shipwright's Sledge",
+            "Sivakrux"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        }
+      ]
+    },
+    {
       "name": "Fallen Braxonia",
       "levelRange": "29-35",
       "isDungeon": true,

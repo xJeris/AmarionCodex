@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net48</TargetFramework>
     <AssemblyName>AmarionCodex</AssemblyName>
-    <Version>0.3.4</Version>
+    <Version>0.3.5</Version>
     <LangVersion>9.0</LangVersion>
     <Deterministic>false</Deterministic>
   </PropertyGroup>
@@ -19,7 +19,7 @@
   <ItemGroup>
     <!-- Harmony (bundled with Lunaris at runtime) -->
     <Reference Include="0Harmony">
-      <HintPath>$(ErenshorDir)\BepInEx\core\0Harmony.dll</HintPath>
+      <HintPath>$(ErenshorDir)\0Harmony.dll</HintPath>
       <Private>false</Private>
     </Reference>
 
