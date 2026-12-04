@@ -554,6 +554,7 @@
           "isBoss": false,
           "loot": [
             "Ancient Pottery Shard",
+            "Azynthian Lute",
             "Azynthian Scripture 1",
             "Azynthian Scripture 2",
             "Azynthian Scripture 3",
@@ -1926,6 +1927,7 @@
             "Braxonian Wrap",
             "Desert Silk Sleeves",
             "Ember Acolyte",
+            "Madman's Lute",
             "Scribbles of a Mad Priest",
             "Spell Scroll: Call of the Void",
             "Spell Scroll: Ice Spear",
@@ -1949,6 +1951,7 @@
             "Braxonian Wrap",
             "Desert Silk Sleeves",
             "Ember Acolyte",
+            "Madman's Lute",
             "Spell Scroll: Call of the Void",
             "Spell Scroll: Ice Spear",
             "Spell Scroll: Immolation",
@@ -2232,6 +2235,29 @@
             "Sivakayan Shield",
             "Sivakayan Wings",
             "Skill Book: Reap and Renew"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Minstrel of Sivakaya",
+          "normalizedName": "minstrel of sivakaya",
+          "minLevel": 38,
+          "maxLevel": 38,
+          "isBoss": true,
+          "loot": [
+            "Armband of Generals",
+            "Resonating Brace",
+            "Ring of the Deceiver",
+            "Ring of the Pious",
+            "Sivakayan Bracer",
+            "Sivakayan Legplate",
+            "Sivakayan Plate",
+            "Sivakayan Sceptre",
+            "Sivakayan Shield",
+            "Sivakayan Wings",
+            "Skill Book: Elrehon's Cacophony"
           ],
           "questsGiven": [],
           "questsTurnIn": [],
@@ -2688,6 +2714,7 @@
           "isBoss": false,
           "loot": [
             "Ancient Bone",
+            "Old Song Book",
             "Polished Longsword",
             "Rotting Cudgel",
             "Rotwood Bow",
@@ -2856,6 +2883,7 @@
             "Sea Glass",
             "Sivakayan Bracer",
             "Sivakayan Legplate",
+            "Sivakayan Lute",
             "Sivakayan Ore",
             "Sivakayan Plate",
             "Sivakayan Straightsword",
@@ -3067,6 +3095,7 @@
             "Braxonian Leather Sleeves",
             "Braxonian Leather Tunic",
             "Braxonian Linens",
+            "Braxonian Lute",
             "Braxonian Mitts",
             "Braxonian Royal Armband",
             "Braxonian Royal Shoes",
@@ -3999,6 +4028,17 @@
       "isDungeon": false,
       "npcs": [
         {
+          "name": "Brandon Uree",
+          "normalizedName": "brandon uree",
+          "minLevel": 15,
+          "maxLevel": 15,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
           "name": "A Grass Spider",
           "normalizedName": "a grass spider",
           "minLevel": 1,
@@ -4645,6 +4685,7 @@
           "maxLevel": 34,
           "isBoss": false,
           "loot": [
+            "Azynthian Lute",
             "Bastion",
             "Chapters of Descent, Passage 5",
             "Chapters of Descent, Passage 6",
@@ -4833,6 +4874,17 @@
       "levelRange": "14-35",
       "isDungeon": false,
       "npcs": [
+        {
+          "name": "Emjae Keenan",
+          "normalizedName": "emjae keenan",
+          "minLevel": 31,
+          "maxLevel": 31,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
         {
           "name": "Boneweaver",
           "normalizedName": "boneweaver",
@@ -5310,6 +5362,7 @@
           "loot": [
             "Aged Interrogation Note",
             "Ancient Bone",
+            "Prisoner's Lute",
             "Water"
           ],
           "questsGiven": [],
@@ -5459,6 +5512,7 @@
           "maxLevel": 17,
           "isBoss": false,
           "loot": [
+            "Fernallan Lute",
             "Priel Officer's Ring",
             "Sea Glass",
             "Seaspice",
@@ -5916,6 +5970,7 @@
             "Ghoul Scab",
             "Luminstone",
             "Star Stone",
+            "Waking Lute",
             "Water"
           ],
           "questsGiven": [],
@@ -6208,6 +6263,7 @@
           "loot": [
             "Citrine Stone",
             "Luminstone",
+            "Molorai Lute",
             "Molorai Manifesto, Pg. 3",
             "Star Stone",
             "The Interrogator"
@@ -7534,6 +7590,17 @@
       "levelRange": "1-50",
       "isDungeon": false,
       "npcs": [
+        {
+          "name": "Joan Jetty",
+          "normalizedName": "joan jetty",
+          "minLevel": 15,
+          "maxLevel": 15,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
         {
           "name": "Cully Edwarse",
           "normalizedName": "cully edwarse",
@@ -8889,6 +8956,17 @@
       "isDungeon": false,
       "npcs": [
         {
+          "name": "Halzee Frange",
+          "normalizedName": "halzee frange",
+          "minLevel": 15,
+          "maxLevel": 15,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
           "name": "A Mature Grass Spider",
           "normalizedName": "a mature grass spider",
           "minLevel": 4,
@@ -9011,6 +9089,7 @@
             "Sea Glass",
             "Sivakayan Bracer",
             "Sivakayan Legplate",
+            "Sivakayan Lute",
             "Sivakayan Ore",
             "Sivakayan Plate",
             "Sivakayan Straightsword",
@@ -9961,6 +10040,7 @@
             "Sea Glass",
             "Sivakayan Bracer",
             "Sivakayan Legplate",
+            "Sivakayan Lute",
             "Sivakayan Ore",
             "Sivakayan Plate",
             "Sivakayan Straightsword",
@@ -10301,6 +10381,7 @@
             "Polished Stone",
             "Ruby",
             "Shadowmaker",
+            "Shivering Lute",
             "Spell Scroll: Healing",
             "Star Stone",
             "Water"
@@ -11067,6 +11148,7 @@
             "Sea Glass",
             "Sivakayan Bracer",
             "Sivakayan Legplate",
+            "Sivakayan Lute",
             "Sivakayan Ore",
             "Sivakayan Plate",
             "Sivakayan Straightsword",
@@ -11631,6 +11713,7 @@
           "isBoss": false,
           "loot": [
             "Brackwood Mace",
+            "Campfire Lute",
             "Carved Bow",
             "Cloth Pants",
             "Cloth Shirt",
@@ -12678,6 +12761,7 @@
             "Light Plate Breastplate",
             "Light Plate Greaves",
             "Nightfall",
+            "Old Song Book",
             "Pg. 1: Faded Entry",
             "Polished Longsword",
             "Rotting Metal Shield",
@@ -12696,6 +12780,7 @@
           "isBoss": false,
           "loot": [
             "Ancient Bone",
+            "Old Song Book",
             "Polished Longsword",
             "Rotting Cudgel",
             "Rotwood Bow",
@@ -13873,6 +13958,50 @@
       "isDungeon": false,
       "npcs": [
         {
+          "name": "Angry Accompanist",
+          "normalizedName": "angry accompanist",
+          "minLevel": 41,
+          "maxLevel": 41,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Hypnotic Accompanist",
+          "normalizedName": "hypnotic accompanist",
+          "minLevel": 41,
+          "maxLevel": 41,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Melancholy Accompanist",
+          "normalizedName": "melancholy accompanist",
+          "minLevel": 41,
+          "maxLevel": 41,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Revitalizing Accompanist",
+          "normalizedName": "revitalizing accompanist",
+          "minLevel": 41,
+          "maxLevel": 41,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
           "name": "Expert Gladiator",
           "normalizedName": "expert gladiator",
           "minLevel": 42,
@@ -13984,6 +14113,7 @@
             "Gladiator's Coil",
             "Planar Stone",
             "Planar Stone Shards",
+            "Screeching Lute",
             "Skyseared Boots",
             "Skyseared Brace",
             "Skyseared Gloves",
@@ -13992,6 +14122,21 @@
             "Skyseared Sleeves",
             "Skyseared Tunic",
             "Spell Scroll: Vitheo's Sight IV"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "The Skald",
+          "normalizedName": "the skald",
+          "minLevel": 42,
+          "maxLevel": 42,
+          "isBoss": true,
+          "loot": [
+            "Observer's Waistband",
+            "Ovation",
+            "Painted Lute"
           ],
           "questsGiven": [],
           "questsTurnIn": [],
@@ -14515,6 +14660,7 @@
             "Light Plate Breastplate",
             "Light Plate Greaves",
             "Nightfall",
+            "Old Song Book",
             "Pg. 1: Faded Entry",
             "Polished Longsword",
             "Rotting Metal Shield",
@@ -14533,6 +14679,7 @@
           "isBoss": false,
           "loot": [
             "Ancient Bone",
+            "Old Song Book",
             "Polished Longsword",
             "Rotting Cudgel",
             "Rotwood Bow",
@@ -15314,6 +15461,7 @@
           "maxLevel": 17,
           "isBoss": false,
           "loot": [
+            "Fernallan Lute",
             "Priel Officer's Ring",
             "Sea Glass",
             "Seaspice",
@@ -15502,6 +15650,7 @@
             "Sea Glass",
             "Sivakayan Bracer",
             "Sivakayan Legplate",
+            "Sivakayan Lute",
             "Sivakayan Ore",
             "Sivakayan Plate",
             "Sivakayan Straightsword",
