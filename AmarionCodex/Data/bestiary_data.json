@@ -2578,6 +2578,66 @@
       "isDungeon": false,
       "npcs": [
         {
+          "name": "Ferdinant",
+          "normalizedName": "ferdinant",
+          "minLevel": 50,
+          "maxLevel": 50,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Faerie Drone",
+          "normalizedName": "faerie drone",
+          "minLevel": 8,
+          "maxLevel": 8,
+          "isBoss": false,
+          "loot": [
+            "Bag of Faerie Dust",
+            "Citrine Stone",
+            "Demon's Crest",
+            "Intact Faerie Wing",
+            "Luminstone",
+            "Recurve Bow",
+            "Seafruit"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Faerie Guard",
+          "normalizedName": "faerie guard",
+          "minLevel": 9,
+          "maxLevel": 9,
+          "isBoss": false,
+          "loot": [
+            "Bag of Faerie Dust",
+            "Citrine Stone",
+            "Demon's Crest",
+            "Intact Faerie Wing",
+            "Luminstone",
+            "Recurve Bow",
+            "Seafruit"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Torin Much",
+          "normalizedName": "torin much",
+          "minLevel": 6,
+          "maxLevel": 6,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
           "name": "A Brittle Skeleton",
           "normalizedName": "a brittle skeleton",
           "minLevel": 1,
@@ -3435,6 +3495,34 @@
       "levelRange": "6-18",
       "isDungeon": false,
       "npcs": [
+        {
+          "name": "A Grassland Ogre Chieftain",
+          "normalizedName": "a grassland ogre chieftain",
+          "minLevel": 10,
+          "maxLevel": 10,
+          "isBoss": false,
+          "loot": [
+            "A Grassland Sap Necklace",
+            "Bread",
+            "Citrine Stone",
+            "Ogre Tooth Club",
+            "Water"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Vaeia Sevust",
+          "normalizedName": "vaeia sevust",
+          "minLevel": 25,
+          "maxLevel": 25,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
         {
           "name": "Verdant Energy",
           "normalizedName": "verdant energy",
@@ -7591,6 +7679,21 @@
       "isDungeon": false,
       "npcs": [
         {
+          "name": "Spark Hatchling",
+          "normalizedName": "spark hatchling",
+          "minLevel": 2,
+          "maxLevel": 2,
+          "isBoss": false,
+          "loot": [
+            "Droplet of Lava",
+            "Flint Carapace",
+            "Luminstone"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
           "name": "Joan Jetty",
           "normalizedName": "joan jetty",
           "minLevel": 15,
@@ -8960,6 +9063,113 @@
           "normalizedName": "halzee frange",
           "minLevel": 15,
           "maxLevel": 15,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Captive Artisan",
+          "normalizedName": "captive artisan",
+          "minLevel": 1,
+          "maxLevel": 1,
+          "isBoss": false,
+          "loot": [
+            "Ancient Bone",
+            "Artisinal Bag"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Ripper Gate Guard",
+          "normalizedName": "ripper gate guard",
+          "minLevel": 27,
+          "maxLevel": 27,
+          "isBoss": false,
+          "loot": [
+            "Ripparian Axe",
+            "Ripparian Greaves",
+            "Ripparian Plate",
+            "Ripparian Soldier Helm",
+            "Ripper Insignia Badge",
+            "Ripper's Gate Key"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Alexandra Jules",
+          "normalizedName": "alexandra jules",
+          "minLevel": 25,
+          "maxLevel": 25,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Cara L'roft",
+          "normalizedName": "cara lroft",
+          "minLevel": 25,
+          "maxLevel": 25,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Gravlo Posser",
+          "normalizedName": "gravlo posser",
+          "minLevel": 25,
+          "maxLevel": 25,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Lasterio Frostwave",
+          "normalizedName": "lasterio frostwave",
+          "minLevel": 22,
+          "maxLevel": 22,
+          "isBoss": false,
+          "loot": [
+            "Arcanist Cap",
+            "Citrine Stone",
+            "Luminstone",
+            "Star Stone"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Phoebe Thistlewick",
+          "normalizedName": "phoebe thistlewick",
+          "minLevel": 20,
+          "maxLevel": 20,
+          "isBoss": false,
+          "loot": [
+            "Bear Bone Club",
+            "Sea Glass",
+            "Star Stone"
+          ],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
+        {
+          "name": "Vermic Vineweaver",
+          "normalizedName": "vermic vineweaver",
+          "minLevel": 22,
+          "maxLevel": 22,
           "isBoss": false,
           "loot": [],
           "questsGiven": [],
@@ -15343,6 +15553,17 @@
       "levelRange": "18-35",
       "isDungeon": false,
       "npcs": [
+        {
+          "name": "Braxon Verono",
+          "normalizedName": "braxon verono",
+          "minLevel": 18,
+          "maxLevel": 18,
+          "isBoss": false,
+          "loot": [],
+          "questsGiven": [],
+          "questsTurnIn": [],
+          "questItems": []
+        },
         {
           "name": "Bommer Olvaro",
           "normalizedName": "bommer olvaro",
